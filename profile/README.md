@@ -17,12 +17,11 @@ do primeiro dia ao suporte depois da entrega.
 
 ### O que já saiu da forja
 
-- **Plataforma Alfa & Beta**: do reconhecimento facial na recepção ao app no bolso do aluno.
-- **Orçamentos Automotivos**: orçamentos com a marca de cada loja, aprovados pelo cliente no celular.
-- **TFA Obras**: orçamento, compras e financeiro de cada obra num só lugar.
-- **Controle de Custos**: custo real, vendas e lucro de cada computador importado.
-
-Os códigos são dos clientes e ficam privados. As telas estão em [thebinaryforge.com.br](https://thebinaryforge.com.br/#trabalhos).
+- Sistema de administração para academia, com reconhecimento facial na recepção
+- Aplicativo mobile para alunos de academia
+- Sistema de orçamentos para oficinas e estética automotiva
+- Sistema de gestão de obras para construtora
+- Controle de custos e vendas para importadora
 
 ### Fale com a gente
 
